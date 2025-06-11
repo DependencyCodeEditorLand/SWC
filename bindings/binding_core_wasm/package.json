@@ -1,5 +1,6 @@
 {
     "devDependencies": {
         "@rstest/core": "0.12.6"
+        "jest": "^30.0.0"
     }
 }
