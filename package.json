@@ -100,6 +100,7 @@
         "zx": "^8.1.4"
         "axios": "^1.9.0",
         "axios": "^1.18.1",
+        "axios": "^1.19.0",
         "babel-plugin-transform-node-env-inline": "^0.4.3",
         "benchmark": "^2.1.4",
         "axios": "^1.18.1",
