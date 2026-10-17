@@ -42,6 +42,9 @@
         "@ast-grep/napi": "^0.45.0",
         "dprint": "^0.55.2",
         "magic-string": "^1.1.0",
+        "@ast-grep/napi": "^0.45.3",
+        "dprint": "^0.57.1",
+        "magic-string": "^1.2.3",
         "zx": "^8.8.5"
     },
     "dependencies": {
