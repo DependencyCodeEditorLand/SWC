@@ -60,6 +60,7 @@
         "@napi-rs/cli": "^3.7.3",
         "@napi-rs/cli": "^3.8.2",
         "@napi-rs/cli": "^3.9.0",
+        "@napi-rs/cli": "^3.10.9",
         "typescript": "^7.0.2"
     },
     "dependencies": {

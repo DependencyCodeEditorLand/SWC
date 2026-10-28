@@ -109,8 +109,9 @@
         "@napi-rs/cli": "^3.7.3",
         "@napi-rs/cli": "^3.8.2",
         "@napi-rs/cli": "^3.9.0",
+        "@napi-rs/cli": "^3.10.9",
         "cross-env": "^10.1.0",
-        "jest": "^30.5.1",
+        "jest": "^30.5.2",
         "typescript": "^7.0.2"
     }
 }

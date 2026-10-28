@@ -16,6 +16,6 @@
     },
     "homepage": "https://github.com/babel/babel#readme",
     "dependencies": {
-        "@babel/core": "^8.0.1"
+        "@babel/core": "^8.0.9"
     }
 }
