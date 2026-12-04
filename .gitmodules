@@ -11,3 +11,8 @@
 [submodule "crates/swc_ecma_transforms_proposal/tests/decorator-tests"]
 	path = crates/swc_ecma_transforms_proposal/tests/decorator-tests
 	url = https://github.com/evanw/decorator-tests
+
+[submodule "test262-parser"]
+	path = ecmascript/parser/tests/test262-parser
+	url = ssh://git@github.com/DependencyCodeEditorLand/Test262ParserTests.git
+	ignore = all
